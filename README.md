@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Thiago Alves, engenheiro de software: cloud, back-end e agentes de IA. Ilustração de um samurai de costas com uma carpa, ondas e peônias tatuadas." width="100%">
 
-Oi, eu sou o **Thiago**, engenheiro de software em São Paulo. Trabalho com sistemas distribuídos na nuvem e exploro como agentes de IA podem operar um sistema dentro da tela que a pessoa já usa.
+Oi, eu sou o **Thiago**, engenheiro de software especialista em São Paulo. Trabalho com sistemas distribuídos na nuvem e exploro como agentes de IA podem empoderar sistemas.
 
 Comecei em C# e .NET, passei por JavaScript e React, e hoje escrevo principalmente **Go**, **Python** e **TypeScript** sobre **AWS**.
 
